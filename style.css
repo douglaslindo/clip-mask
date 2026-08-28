@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Container de cada destino */
+.card {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Efeito de texto preenchido com imagem e paralaxe ao rolar */
+.texto-imagem {
+  font-size: 11rem;
+  font-weight: 900;
+  font-family: 'Times New Roman', Times, serif;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  
+  /* Aplica a imagem como fundo do texto */
+  background-size: cover;
+  background-position: center;
+
+  /* background-attachment: fixed cria o efeito da imagem descer junto ao scroll */
+  background-attachment: fixed;
+  
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  
+  margin-bottom: 20px;
+}
+
+/* Imagens das 4 cidades */
+.rio {
+  background-image: url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200');
+}
+
+.toquio {
+  background-image: url('https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&w=1200');
+}
+
+.londres {
+  background-image: url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=1200');
+}
+
+.roma {
+  background-image: url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=1200');
+}
+
+/* Descrição abaixo do título */
+.card p {
+  max-width: 650px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+/* Botão Read More */
+.btn-read-more {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 1px solid #333333;
+  color: #333333;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.btn-read-more:hover {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+/* Ajuste de responsividade para telas menores */
+@media (max-width: 768px) {
+  .texto-imagem {
+    font-size: 4.5rem;
+    /* Desativa fixed em telas móveis para evitar incompatibilidades de renderização */
+    background-attachment: scroll;
+  }
+}
